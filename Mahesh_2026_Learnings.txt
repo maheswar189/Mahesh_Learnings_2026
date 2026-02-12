@@ -23,5 +23,8 @@
 ---------------------------
 
 1)Data structures
+  Binary Search 
+
+--------------------------
 2)System Design
 3)AI Tools
