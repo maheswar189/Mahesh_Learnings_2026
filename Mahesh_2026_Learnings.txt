@@ -1,0 +1,27 @@
+
+1)Java design Patterns
+2)Java features 8 to 25 practical 
+3)Multithreading depth 
+4)
+------------------------------
+1)Springboot security POC's
+2)Spring batch POCs
+3)Spring JPA 
+4)Spring AOP 
+5)Spring Filters 
+--------------------------------
+1)Microservices POC's
+
+---------------------------------
+1)AWS 
+2)Docker 
+3)Kubernetes
+4)React Js
+5)Redis Cache
+6)CI CD
+
+---------------------------
+
+1)Data structures
+2)System Design
+3)AI Tools
